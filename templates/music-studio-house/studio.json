@@ -1,0 +1,12 @@
+{
+  "studio": "Maple Key Studio (fictional)",
+  "slot_draft_lead_hours": 24,
+  "reenrollment": {
+    "enabled": true,
+    "lean_months": [12],
+    "fill_below_percent": 60,
+    "window_days": 7,
+    "maximum_candidates": 4,
+    "offer": {"proposed_discount_pct": 5, "maximum_discount_pct": 10}
+  }
+}

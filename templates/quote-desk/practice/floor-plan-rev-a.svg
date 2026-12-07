@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-label="Synthetic floor plan revision A">
+  <rect width="600" height="260" fill="#fff"/>
+  <g fill="none" stroke="#222" stroke-width="3">
+    <rect x="35" y="65" width="240" height="140"/><path d="M145 65v140"/>
+    <rect x="325" y="65" width="240" height="140"/><path d="M435 65v140"/>
+  </g>
+  <g fill="#222" font-family="sans-serif" font-size="17">
+    <text x="35" y="32">SYNTHETIC — RFQ-1042 — REV A</text>
+    <text x="55" y="115">Floor 1</text><text x="155" y="115">Office A</text>
+    <text x="345" y="115">Floor 2</text><text x="445" y="115">Office B</text>
+    <text x="35" y="236">Not to scale. Routing and dimensions intentionally omitted.</text>
+  </g>
+</svg>

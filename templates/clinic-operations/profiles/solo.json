@@ -1,0 +1,14 @@
+{
+  "clinic": "Juniper Solo Practice (fictional)",
+  "sites": {"office": {"hours": "Mon–Fri 09:00–16:00", "services": ["consultation-request"]}},
+  "home_site": "office",
+  "satellite_site": null,
+  "enabled": ["appointments"],
+  "roles": {
+    "front_desk": ["appointment.intake"],
+    "scheduler": ["appointment.review"],
+    "steward": []
+  },
+  "owners": {"appointments": "scheduler"},
+  "opening_stock": {}
+}

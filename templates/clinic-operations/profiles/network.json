@@ -1,0 +1,20 @@
+{
+  "clinic": "Juniper Clinic Network (fictional)",
+  "sites": {
+    "hub": {"hours": "Mon–Sat 08:00–17:00", "services": ["consultation-request"]},
+    "satellite": {"hours": "Mon–Fri 10:00–15:00", "services": ["consultation-request"]}
+  },
+  "home_site": "hub",
+  "satellite_site": "satellite",
+  "enabled": ["appointments", "transfers"],
+  "roles": {
+    "front_desk": ["appointment.intake"],
+    "scheduler": ["appointment.review"],
+    "stock_sender": ["transfer.propose", "transfer.dispatch"],
+    "stock_receiver": ["transfer.receive"],
+    "pharmacist": ["transfer.resolve"],
+    "steward": []
+  },
+  "owners": {"appointments": "scheduler", "transfers": "pharmacist"},
+  "opening_stock": {"hub": 100, "satellite": 20}
+}
